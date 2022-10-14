@@ -1,2 +1,4 @@
-Welcome to the pycor wiki!
-Please ensure the wiki is on development and will be released at 1.01.0
+Welcome to the PyCor wiki!
+
+This wiki can tell you all the commands, items, and more.
+Get started on selecting a page and reading on it.
